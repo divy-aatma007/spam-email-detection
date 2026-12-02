@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spam Email Filter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Spam Email Filter</h1>
+    <p class="subtitle">Paste the email subject and body below to check if it looks like spam or a normal message.</p>
+
+    <div class="form-group">
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" placeholder="e.g. Meeting notes for tomorrow">
+    </div>
+
+    <div class="form-group">
+      <label for="body">Email Content</label>
+      <textarea id="body" rows="8" placeholder="Paste the email text here..."></textarea>
+    </div>
+
+    <div class="actions">
+      <button id="checkBtn" type="button">Check Email</button>
+      <button id="clearBtn" type="button" class="secondary">Clear</button>
+    </div>
+
+    <div class="samples">
+      <span>Try sample:</span>
+      <button type="button" class="link-btn" id="sampleSpam">Spam example</button>
+      <span>|</span>
+      <button type="button" class="link-btn" id="sampleHam">Normal example</button>
+    </div>
+
+    <div id="resultBox" class="result hidden">
+      <h2 id="resultTitle"></h2>
+      <p id="resultText"></p>
+      <ul id="reasonsList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
